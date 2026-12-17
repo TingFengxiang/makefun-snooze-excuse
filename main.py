@@ -16,6 +16,7 @@ def entry_text():
 
 def main():
     # Create /output if needed, then write the judged line.
+    # The output must stay byte-for-byte identical to LINES.
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(entry_text(), encoding="utf-8")
